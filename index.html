@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ammar & Romysaa — Wedding Invitation</title>
+<title>Ammar & R — Wedding Invitation</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -56,23 +56,6 @@
   /* ── PETALS ── */
   #petals-canvas {
     position: fixed; inset: 0; pointer-events: none; z-index: 8999;
-  }
-
-  /* ── MUSIC BUTTON ── */
-  #music-btn {
-    position: fixed; bottom: 28px; left: 28px; z-index: 500;
-    width: 48px; height: 48px; border-radius: 50%;
-    background: var(--dark); border: none; cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 4px 20px rgba(44,35,24,0.3);
-    transition: transform 0.3s, background 0.3s; font-size: 1.1rem;
-  }
-  #music-btn:hover { transform: scale(1.1); background: var(--gold); }
-  #music-btn.playing { background: var(--gold); }
-  .music-ripple {
-    position: absolute; border-radius: 50%;
-    border: 1px solid var(--gold); opacity: 0;
-    animation: ripple 2s ease-out infinite;
   }
 
   /* ── SHARE BUTTON ── */
@@ -399,7 +382,7 @@ nav{
  border-bottom:1px solid rgba(212,175,55,.2);
 }
 
-#music-btn,#share-btn{
+#share-btn{
  box-shadow:0 0 22px rgba(212,175,55,.35);
 }
 
@@ -465,18 +448,6 @@ footer{
 <!-- Floating Hearts -->
 <div class="floating-hearts" id="hearts"></div>
 
-<!-- Music -->
-<button id="music-btn" title="Play / Pause music">
-  <div class="music-ripple"></div>🎵
-</button>
-<!-- 
-  ⬇️ ضع رابط MP3 مباشر لأغنية Love Story - Indila هنا
-  مثال: <source src="YOUR_DIRECT_MP3_LINK_HERE" type="audio/mpeg">
--->
-<audio id="bg-music" loop>
-  <source src="love storyedit (درجة الصوت 0.00 - سرعة إيقاع 100).mp3" type="audio/mpeg">
-</audio>
-
 <!-- Share -->
 <button id="share-btn" title="Share Invitation">🔗</button>
 
@@ -485,8 +456,8 @@ footer{
   <div class="nav-logo">A <span>&</span> R</div>
   <ul class="nav-links">
     <li><a href="#home">Home</a></li>
-        <li><a href="#faq">FAQ</a></li>
     <li><a href="#details">Details</a></li>
+    <li><a href="#faq">FAQ</a></li>
   </ul>
 </nav>
 
@@ -514,24 +485,6 @@ footer{
     <div class="countdown-item"><div class="flip-box"><div class="countdown-num" id="cd-hours">00</div></div><div class="countdown-unit">Hours</div></div>
     <div class="countdown-item"><div class="flip-box"><div class="countdown-num" id="cd-mins">00</div></div><div class="countdown-unit">Minutes</div></div>
     <div class="countdown-item"><div class="flip-box"><div class="countdown-num" id="cd-secs">00</div></div><div class="countdown-unit">Seconds</div></div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq">
-  <div class="faq-inner">
-    <h2 class="section-title">FAQ</h2>
-    <div class="section-divider"><div class="section-divider-line"></div><div class="section-divider-diamond"></div><div class="section-divider-line"></div></div>
-
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">Are gifts expected? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><p>Your presence is our greatest gift! If you wish to give something, a heartfelt card would mean the world to us.</p></div>
-    </div>
-    
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">What time should I arrive? <span class="faq-icon">+</span></button>
-      <div class="faq-a"><p>The celebration begins at 8:00 PM. We suggest arriving 15–20 minutes early to get settled comfortably before the festivities start.</p></div>
-    </div>
   </div>
 </section>
 
@@ -563,18 +516,36 @@ footer{
   </div>
 </section>
 
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-inner">
+    <h2 class="section-title">FAQ</h2>
+    <div class="section-divider"><div class="section-divider-line"></div><div class="section-divider-diamond"></div><div class="section-divider-line"></div></div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Are gifts expected? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>Your presence is our greatest gift! If you wish to give something, a heartfelt card or a contribution toward our future together would mean the world to us.</p></div>
+    </div>
+    
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What time should I arrive? <span class="faq-icon">+</span></button>
+      <div class="faq-a"><p>The celebration begins at 8:00 PM. We suggest arriving 15–20 minutes early to get settled comfortably before the festivities start.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- MESSAGE -->
 <section id="message">
   <div class="message-inner">
     <div class="section-divider" style="margin-bottom:48px;"><div class="section-divider-line"></div><div class="section-divider-diamond"></div><div class="section-divider-line"></div></div>
     <p class="message-quote">"We are so grateful you are part of our lives. Your presence on our wedding day would mean the world to us — come celebrate love, joy, and a new beginning."</p>
-    <p class="message-sig">— Ammar &amp; Romysaa</p>
+    <p class="message-sig">— Ammar &amp; Roymsaa</p>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-names">Ammar <span>&amp;</span> Romysaa</div>
+  <div class="footer-names">Ammar <span>&amp;</span> Roymsaa</div>
   <p class="footer-date">June 28, 2026 · Ras El Bar, Damietta</p>
 </footer>
 
@@ -665,7 +636,7 @@ function animateLetters(elId, text, baseDelay) {
   });
 }
 animateLetters('name1', 'Ammar',   0.5);
-animateLetters('name2', 'Romysaa', 1.0);
+animateLetters('name2', 'Roymsaa', 1.0);
 
 /* ── FLOATING HEARTS ── */
 const heartsEl = document.getElementById('hearts');
@@ -713,19 +684,9 @@ function toggleFaq(btn) {
   if (!isOpen) { ans.classList.add('open'); btn.classList.add('open'); icon.textContent = '+'; }
 }
 
-/* ── MUSIC ── */
-const musicBtn = document.getElementById('music-btn');
-const audio    = document.getElementById('bg-music');
-let playing = false;
-musicBtn.addEventListener('click', () => {
-  playing ? (audio.pause(), musicBtn.innerHTML='<div class="music-ripple"></div>🎵', musicBtn.classList.remove('playing'))
-           : (audio.play().catch(()=>{}), musicBtn.innerHTML='<div class="music-ripple"></div>🔇', musicBtn.classList.add('playing'));
-  playing = !playing;
-});
-
 /* ── SHARE ── */
 document.getElementById('share-btn').addEventListener('click', async () => {
-  const data = { title: 'Ammar & Romysaa — Wedding Invitation', text: 'You are cordially invited to celebrate with us on June 28, 2026 in Ras El Bar, Damietta.', url: window.location.href };
+  const data = { title: 'Ammar & Roymsaa — Wedding Invitation', text: 'You are cordially invited to celebrate with us on June 28, 2026 in Ras El Bar, Damietta.', url: window.location.href };
   if (navigator.share) { try { await navigator.share(data); } catch(e){} }
   else { navigator.clipboard.writeText(window.location.href).then(() => alert('Link copied to clipboard!')); }
 });
